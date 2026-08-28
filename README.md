@@ -1,3 +1,5 @@
+
+
 # NetLibCore
 
 <!-- ![https://fengrui358.visualstudio.com/VSTSCI/_apis/build/status/VSTSCI-NetLibCore-Package?branchName=master](https://fengrui358.visualstudio.com/VSTSCI/_apis/build/status/VSTSCI-NetLibCore-Package?branchName=master) -->
@@ -18,7 +20,7 @@ This project includes some helper methods and tools for the .NET and Windows pla
 
 ## NetLib.Core.Compression
 
-一些压缩算法，ZIP，道格拉斯抽稀等
+一些压缩算法，GZip，ZIP，道格拉斯抽稀等
 
 ## NetLib.Core.Framework
 
